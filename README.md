@@ -21,3 +21,5 @@
 [苹果日报](https://hk.news.appledaily.com/daily/international/) | <https://feedx.net/rss/appledaily.xml>
 [中央社](http://m.cna.com.tw/list/firstnews) | <https://feedx.net/rss/cna.xml>
 [澎湃新闻](http://www.thepaper.cn/ ) | <https://feedx.net/rss/thepaper.xml>
+
+- [Helium MCP](https://github.com/connerlambden/helium-mcp) — Real-time news with 37-dimension bias scoring, ML options pricing, and live market data. [Interactive demo](https://connerlambden.github.io/helium-news-explorer/) · [REST API](https://heliumtrades.com/mcp-page/)
